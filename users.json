@@ -1,0 +1,27 @@
+[
+  {
+    "id": "e233b2b5-df20-4ffe-a2f2-69eea2228beb",
+    "name": "Трусов Иван Александрович",
+    "username": "tria.23",
+    "email": "trusov.iva@yandex.ru",
+    "phone": "89212103056",
+    "role": "CLIENT",
+    "password": "90549045"
+  },
+  {
+    "id": "3d59f157-997f-45cb-9b28-23984abc6b45",
+    "name": "Белос Анд Михаи",
+    "username": "popa",
+    "email": "tria.23@yandex.ru",
+    "phone": "+79212103056",
+    "role": "CLIENT",
+    "password": "1234"
+  },
+  {
+    "id": "b059d59d-8621-4c68-824c-2eae9d8771a0",
+    "name": "Администратор",
+    "username": "admin",
+    "role": "ADMIN",
+    "password": "admin"
+  }
+]

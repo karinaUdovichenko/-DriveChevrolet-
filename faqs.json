@@ -1,0 +1,9 @@
+[
+  {
+    "id": "faq1",
+    "question": "Какие модели Шевроле представлены?",
+    "answer": "Aveo, Cruze, Malibu, Equinox, Tahoe и Silverado.",
+    "order": 1,
+    "published": true
+  }
+]
